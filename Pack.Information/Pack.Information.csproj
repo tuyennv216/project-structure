@@ -20,4 +20,8 @@
    <ProjectReference Include="..\Core.Metadata\Core.Metadata.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Folder Include="Metadata\" />
+  </ItemGroup>
+
 </Project>

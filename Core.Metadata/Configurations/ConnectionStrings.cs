@@ -6,5 +6,6 @@
 		public string HistoryCS { get; set; } = string.Empty;
 		public string IdentityCS { get; set; } = string.Empty;
 		public string MonitorCS { get; set; } = string.Empty;
+		public string InfoCS { get; set; } = string.Empty;
 	}
 }

@@ -2,12 +2,12 @@
 {
 	internal class WorkflowNeedState
 	{
-		public bool NeedState(string Workflow, string CurrentState, string TargetState)
+		public bool NeedState(string Workflow, string NextState, string TargetState)
 		{
-			if (string.IsNullOrEmpty(CurrentState))
+			if (string.IsNullOrEmpty(NextState))
 				return true;
 
-			return Workflow.IndexOf(CurrentState) < Workflow.IndexOf(TargetState);
+			return Workflow.IndexOf(NextState) == Workflow.IndexOf(TargetState);
 		}
 	}
 }

@@ -7,11 +7,7 @@ using Core.Metadata.Options;
 using Core.Monitor.Configs;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.IdentityModel.Tokens;
-using Pack.Bid.Configs;
 using Pack.Information.Configs;
-using Pack.Job.Configs;
-using Pack.Statistic.Configs;
-using Pack.Verification.Configs;
 using Scalar.AspNetCore;
 using System.Text;
 

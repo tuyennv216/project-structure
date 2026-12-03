@@ -1,9 +1,8 @@
 ﻿using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.DependencyInjection;
 using Pack.Information.Cases.Customers;
-using Pack.Information.Cases.Workers;
-using Pack.Information.Cases.Workshops;
 using Pack.Information.Contexts;
+using Pack.Information.Lifecycles;
 
 namespace Pack.Information.Configs
 {
@@ -13,6 +12,11 @@ namespace Pack.Information.Configs
 		{
 			// Đăng ký DbContext
 			services.AddDbContext<InfoDb>(options => options.UseNpgsql(connectionString));
+
+			// Đăng ký Lifecycle
+			services.AddSingleton<CustomerLifecycle>();
+			services.AddSingleton<WorkerLifecycle>();
+			services.AddSingleton<WorkshopLifecycle>();
 
 			// Đăng ký Service nghiệp vụ
 			services.AddScoped<CustomerApprove>();

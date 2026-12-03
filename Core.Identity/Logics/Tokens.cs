@@ -11,7 +11,7 @@ namespace Core.Identity.Logics
 		{
 			var tokenHandler = new JsonWebTokenHandler();
 
-			var key = Encoding.UTF8.GetBytes(jwtSettings.SecretKey);
+			var key = Encoding.UTF8.GetBytes(jwtSettings.Key);
 			var securityKey = new SymmetricSecurityKey(key);
 			var credentials = new SigningCredentials(securityKey, SecurityAlgorithms.HmacSha256Signature);
 

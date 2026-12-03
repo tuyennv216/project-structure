@@ -18,6 +18,7 @@ namespace Core.Identity.Configs
 			services.AddScoped<IdentityForgotPassword>();
 			services.AddScoped<IdentityLogout>();
 			services.AddScoped<IdentityLogin>();
+			services.AddScoped<IdentityLoginFake>();
 			services.AddScoped<IdentityRefreshToken>();
 			services.AddScoped<IdentityRegister>();
 			services.AddScoped<IdentityResetPassword>();

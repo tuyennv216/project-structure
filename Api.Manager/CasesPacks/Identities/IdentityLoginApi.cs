@@ -11,7 +11,7 @@ namespace Api.Manager.CasesPacks.Identities
 			public required string Email { get; set; }
 			public required string Password { get; set; }
 			public required string Device { get; set; }
-			public required string Passcode { get; set; }
+			public string Passcode { get; set; }
 		}
 
 		public class LoginValidator : AbstractValidator<LoginRequest>

@@ -9,8 +9,8 @@ namespace Api.Public.Cases.Customers
 		public class CustomerCreateRequest
 		{
 			public Guid Id { get; set; }
-			public string Name { get; set; }
-			public string PhoneNumber { get; set; }
+			public required string Name { get; set; }
+			public required string PhoneNumber { get; set; }
 		}
 
 		[HttpPost("/api/customer/create")]

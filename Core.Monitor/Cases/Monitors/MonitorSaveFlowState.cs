@@ -17,7 +17,7 @@ namespace Core.Monitor.Cases.Monitors
 
 			if (flowState == null) return false;
 
-			flowState.CurrentState = NewState;
+			flowState.NextState = NewState;
 
 			_monitorDb.FlowStates.Update(flowState);
 

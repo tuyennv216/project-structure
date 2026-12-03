@@ -7,7 +7,11 @@ using Core.Metadata.Options;
 using Core.Monitor.Configs;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.IdentityModel.Tokens;
+using Pack.Bid.Configs;
 using Pack.Information.Configs;
+using Pack.Job.Configs;
+using Pack.Statistic.Configs;
+using Pack.Verification.Configs;
 using Scalar.AspNetCore;
 using System.Text;
 
@@ -21,7 +25,11 @@ builder.Services.AddIdentityCore(builder.Configuration.GetConnectionString("Iden
 builder.Services.AddMonitorCore(builder.Configuration.GetConnectionString("MonitorCS")!);
 builder.Services.AddScoped<IActiveUser, ActiveUser>();
 
+builder.Services.AddBidPackage(builder.Configuration.GetConnectionString("BidCS")!);
 builder.Services.AddInfoPackage(builder.Configuration.GetConnectionString("InfoCS")!);
+builder.Services.AddJobPackage(builder.Configuration.GetConnectionString("JobCS")!);
+builder.Services.AddStatisticPackage(builder.Configuration.GetConnectionString("StatCS")!);
+builder.Services.AddVerificationPackage(builder.Configuration.GetConnectionString("VerifyCS")!);
 
 builder.Services.AddCors(options =>
 {

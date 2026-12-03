@@ -5,7 +5,7 @@ using Core.Metadata.Results;
 using Microsoft.EntityFrameworkCore;
 using Pack.Information.Contexts;
 using Pack.Information.Entities;
-using Pack.Information.Metadata;
+using static Pack.Information.Lifecycles.CustomerLifecycle;
 
 namespace Pack.Information.Cases.Customers
 {

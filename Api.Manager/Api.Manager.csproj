@@ -19,11 +19,7 @@
    <ProjectReference Include="..\Core.Identity\Core.Identity.csproj" />
    <ProjectReference Include="..\Core.Metadata\Core.Metadata.csproj" />
    <ProjectReference Include="..\Core.Monitor\Core.Monitor.csproj" />
-   <ProjectReference Include="..\Pack.Bid\Pack.Bid.csproj" />
    <ProjectReference Include="..\Pack.Information\Pack.Information.csproj" />
-   <ProjectReference Include="..\Pack.Job\Pack.Job.csproj" />
-   <ProjectReference Include="..\Pack.Statistic\Pack.Statistic.csproj" />
-   <ProjectReference Include="..\Pack.Verification\Pack.Verification.csproj" />
   </ItemGroup>
 
 </Project>

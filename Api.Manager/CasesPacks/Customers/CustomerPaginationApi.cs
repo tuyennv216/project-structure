@@ -4,7 +4,7 @@ using FluentValidation;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Pack.Information.Entities;
-using Pack.Information.Metadata;
+using static Pack.Information.Lifecycles.CustomerLifecycle;
 
 namespace Api.Manager.CasesPacks.Customers
 {
