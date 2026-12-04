@@ -1,5 +1,17 @@
-Cấu trúc dự án bao gồm phân quyền, lịch sử, định danh, và gỡ lỗi.
+Dự án gồm phần Core là những thành phần cốt lõi, và Pack với mỗi nghiệp vụ riêng.
+Api giao tiếp với từng đối tượng người dùng cuối.
 
-Gói package gồm: Usercases theo nghiệp vụ. Sử dụng Entity Framework kết nối dữ liệu.
+Trong Api
+Cấu hình Active User, Global Exception Handling,...
+Validate và chuyển tiếp dữ liệu đến nơi xử lý.
 
-Chi tiết tại blog: [Project Structure](https://rualaptrinh.blogspot.com/2026/11/cau-truc-du-an.html)
+Trong Core
+Định danh và phân quyền
+Lưu trạng thái luồng request đang chạy, debug gỡ lỗi.
+
+Trong Pack
+Cases tương ứng với mỗi chức năng.
+Configs để đăng ký những thành phần sử dụng.
+Lifecycles quản lý trạng thái của những đối tượng.
+
+Thêm tại Blog: [Project Structure](https://rualaptrinh.blogspot.com/2026/11/cau-truc-du-an.html)
