@@ -1,17 +1,18 @@
-Dự án gồm phần Core là những thành phần cốt lõi, và Pack với mỗi nghiệp vụ riêng.
-Api giao tiếp với từng đối tượng người dùng cuối.
 
-Trong Api
-Cấu hình Active User, Global Exception Handling,...
-Validate và chuyển tiếp dữ liệu đến nơi xử lý.
+Dự án gồm phần **Core** là những thành phần cốt lõi, và **Pack** với mỗi nghiệp vụ riêng.  
+**Api** giao tiếp với từng đối tượng người dùng cuối.
 
-Trong Core
-Định danh và phân quyền
-Lưu trạng thái luồng request đang chạy, debug gỡ lỗi.
+### Trong Api
+- Cấu hình Active User, Global Exception Handling,...
+- Validate và chuyển tiếp dữ liệu đến nơi xử lý.
 
-Trong Pack
-Cases tương ứng với mỗi chức năng.
-Configs để đăng ký những thành phần sử dụng.
-Lifecycles quản lý trạng thái của những đối tượng.
+### Trong Core
+- Định danh và phân quyền.
+- Lưu trạng thái luồng request đang chạy, debug gỡ lỗi.
+
+### Trong Pack
+- **Cases** tương ứng với mỗi chức năng.
+- **Configs** để đăng ký những thành phần sử dụng.
+- **Lifecycles** quản lý trạng thái của những đối tượng.
 
 Thêm tại Blog: [Project Structure](https://rualaptrinh.blogspot.com/2026/11/cau-truc-du-an.html)
