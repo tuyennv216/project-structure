@@ -13,6 +13,6 @@ Dự án gồm phần **Core** là những thành phần cốt lõi, và **Pack*
 ### Trong Pack
 - **Cases** tương ứng với mỗi chức năng.
 - **Configs** để đăng ký những thành phần sử dụng.
-- **Lifecycles** quản lý trạng thái của những đối tượng.
+- **Lifecycles** quản lý, thể hiện những trạng thái và mối quan hệ của chúng của 1 đối tượng. Có thể là Step, Level, State,...
 
 Thêm tại Blog: [Project Structure](https://rualaptrinh.blogspot.com/2026/11/cau-truc-du-an.html)
