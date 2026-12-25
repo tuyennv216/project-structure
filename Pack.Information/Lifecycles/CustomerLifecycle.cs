@@ -1,9 +1,9 @@
-﻿using Core.Metadata.Names;
-using Core.Metadata.Options;
+﻿using Core.Metadata.Lifecycles;
+using Core.Metadata.Names;
 
 namespace Pack.Information.Lifecycles;
 
-public sealed class CustomerLifecycle : ItemLifecycle
+public sealed class CustomerLifecycle : StatusLifecycle
 {
 	public static class CustomerStatus
 	{
